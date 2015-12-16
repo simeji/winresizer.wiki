@@ -1,4 +1,7 @@
-Welcome to the winresizer wiki!
+Winresizer
+===
+
+Easy resizing of your vim windows.
 
 ## Demo
 
